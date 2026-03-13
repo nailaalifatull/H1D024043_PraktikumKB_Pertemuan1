@@ -1,7 +1,7 @@
 import random
 import datetime
 
-print("=== APLIKASI REKOMENDASI AKTIVITAS HARIAN ===")
+print("=== APLIKASI REKOMENDASI DAILY ACTIVITIES ===")
 
 sekarang = datetime.datetime.now()
 print("Tanggal:", sekarang.strftime("%d-%m-%Y"))
@@ -11,7 +11,7 @@ mood_list = ["Semangat", "Biasa", "Capek"]
 
 aktivitas = {
     "Semangat": ["Olahraga", "Memasak", "Membersihkan kamar"],
-    "Biasa": ["Membaca buku", "Menonton film", "Jalan santai"],
+    "Biasa": ["Membaca AU", "Menonton film", "Jalan santai"],
     "Capek": ["Istirahat", "Mendengarkan musik", "Tidur"]
 }
 
